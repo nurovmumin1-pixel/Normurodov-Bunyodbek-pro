@@ -1,0 +1,96 @@
+
+.a:hover {
+    background: black;
+    /* fon rangi o'zgaradi */
+    color:white ;
+    /* yozuv rangi o'zgaradi */
+    background-color: black;
+    
+    box-shadow: 0 0 15px black;
+    /* soya chiqadi */
+    border: 2px solid white;
+    /* border chiqadi */
+}
+input{
+    
+    border-radius: 20px;
+    padding: 5px;
+}
+input:hover{
+    border: 3px solid black;
+    box-shadow: 0 0 40px black;
+}
+.ssa{
+    color: #000;
+    
+}
+.div{
+    padding-top: 40px;
+    padding-right: 0px;
+}
+.div input{
+     padding: 10px;
+    padding-left: 190px;
+    padding-right: 140px;
+   
+}
+.div button{
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: black;
+    color: white;
+    padding-left: 190px;
+    padding-right: 190px;
+}
+
+
+.footer {
+    background: #000;
+    color: #aaa;
+    text-align: center;
+    padding: 20px 10px;
+    font-size: 14px;
+    margin-top: 40px;
+    padding-left: 576;
+    padding-right: 576;
+    margin-top: 120px;
+}
+
+.footer span {
+    color: #fff;
+    font-weight: 600;
+}
+
+.footer p {
+    margin: 0;
+}
+.h2:hover{
+     
+    box-shadow: 0 0 40px black;
+}
+
+
+
+
+
+.input-box {
+    display: flex;
+    align-items: center;
+    background: #eee;
+    border-radius: 30px;
+    padding: 5px 15px;
+    margin: 15px 0;
+}
+
+.input-box input {
+    border: none;
+    outline: none;
+    background: transparent;
+    flex: 1;
+    padding: 10px;
+}
+
+.icon {
+    font-size: 18px;
+}
